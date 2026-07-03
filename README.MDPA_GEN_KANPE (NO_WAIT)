@@ -80,3 +80,6 @@ for m in methodes:
 doc.add_heading("Résultats attendus", level=1)
 doc.add_paragraph(
     "- Rediksyon—
+
+#---Règles ajouter----
+#j'ai ajouté des regles afin que personne ne puisse push directement vers la branche principale
