@@ -81,5 +81,12 @@ doc.add_heading("Résultats attendus", level=1)
 doc.add_paragraph(
     "- Rediksyon—
 
-#---Règles ajouter----
-#j'ai ajouté des regles afin que personne ne puisse push directement vers la branche principale
+##----Flux de Travail & Protection du Code----
+
+Pour garantir la stabilité de l'application, la branche principale **`main`** est protégée. Aucun commit direct n'est autorisé dessus.
+
+### Comment contribuer ?
+
+1. **Créer une branche de travail** à partir de `main` ou de la branche de l'équipe (`QA/devOPS`) :
+   ```bash
+   git checkout -b feature/nom-de-ta-fonctionnalite
