@@ -79,4 +79,21 @@ for m in methodes:
 # --- Résultats attendus ---
 doc.add_heading("Résultats attendus", level=1)
 doc.add_paragraph(
-    "- Rediksyon—
+    "- Réduction du temps d'attente pour les clients en succursale.\n"
+    "- Meilleure organisation et gestion des files d'attente.\n"
+    "- Optimisation des services bancaires grâce à l'application Pa Gen Kanpe."
+)
+
+# --- Maquettes et Mockups UX/UI ---
+doc.add_heading("Maquettes et Mockups UX/UI", level=1)
+doc.add_paragraph(
+    "Les maquettes fonctionnelles et les mockups représentatifs de l'application "
+    "PA GEN KANPE ont été intégrés dans le dépôt GitHub officiel :"
+)
+
+doc.add_paragraph("1. Écran 1 - Accueil : ecran1-accueil.jpeg")
+doc.add_paragraph("2. Écran 2 - Choix du service : ecran2-service.jpeg")
+doc.add_paragraph("3. Écran 3 - Suivi de position : ecran3-suivi.jpeg")
+doc.add_paragraph("4. Aperçu multi-supports : mockups-responsive.jpeg")
+
+
